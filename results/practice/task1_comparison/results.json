@@ -1,0 +1,849 @@
+{
+  "config": {
+    "restarts": 10,
+    "population": 200,
+    "iterations": 100,
+    "max_height": 5,
+    "gp_population": 500,
+    "gp_generations": 15,
+    "smoke": false,
+    "skip_gplearn": false,
+    "skip_ml": false,
+    "skip_itea": false,
+    "skip_ffx": false,
+    "itea_popsize": 100,
+    "itea_gens": 100
+  },
+  "methods": {
+    "modified_ais": {
+      "runs": [
+        {
+          "seed": 0,
+          "rmse_train": 24.397106000285962,
+          "rmse_test": 24.652128549072593,
+          "r2_train": -4.945735763531566,
+          "r2_test": -4.792570357922399,
+          "n_nodes": 19,
+          "height": 6,
+          "elapsed_sec": 0.9136097431182861,
+          "expression": "(square(((sin(x5) * 4.3696084527492614e-10) * (x2 + x2))) / (cos((x3 * x1)) / (2.381504894797861 - neg(x1))))"
+        },
+        {
+          "seed": 1,
+          "rmse_train": 9.038263786811466,
+          "rmse_test": 9.30223558380105,
+          "r2_train": 0.18398338218896704,
+          "r2_test": 0.17522186689547437,
+          "n_nodes": 19,
+          "height": 5,
+          "elapsed_sec": 1.431032419204712,
+          "expression": "((sqrt_abs((7.294687724814466 + x3)) + 26.891717255983593) - (((x5 + x1) + (x3 + 64.73181224923937)) / square((-2.8795816260517606 + x3))))"
+        },
+        {
+          "seed": 2,
+          "rmse_train": 8.894257468878127,
+          "rmse_test": 9.052969712758282,
+          "r2_train": 0.20977935312001783,
+          "r2_test": 0.2188317112159256,
+          "n_nodes": 8,
+          "height": 5,
+          "elapsed_sec": 0.9877121448516846,
+          "expression": "((34.317621976130326 * (log_abs(x3) - 1.1834953884188288)) + -0.48297440703705263)"
+        },
+        {
+          "seed": 3,
+          "rmse_train": 5.036771600414267,
+          "rmse_test": 5.047037772105299,
+          "r2_train": 0.7465843138992585,
+          "r2_test": 0.7572073249323238,
+          "n_nodes": 24,
+          "height": 6,
+          "elapsed_sec": 1.7618496417999268,
+          "expression": "((((sin(x4) / -0.1581627541516055) + (x5 - -38.379025840377835)) - -0.026037152644589855) - (((x1 + -8.980968552780197) - (x4 + x5)) / ((x3 + x3) / -20.038319672427644)))"
+        },
+        {
+          "seed": 4,
+          "rmse_train": 1338.762729227273,
+          "rmse_test": 1390.8366697989243,
+          "r2_train": -17902.4284463427,
+          "r2_test": -18437.03924581842,
+          "n_nodes": 27,
+          "height": 5,
+          "elapsed_sec": 1.8623096942901611,
+          "expression": "(((-15.60216346235379 / sin(x5)) / ((x4 + -5.846274965995569) * sin(x4))) - (((x1 / x4) + (x4 * 0.007256527796733024)) + ((x3 * x5) * (x2 * x3))))"
+        },
+        {
+          "seed": 5,
+          "rmse_train": 5.220602149817976,
+          "rmse_test": 5.31551908354275,
+          "r2_train": 0.7277485670956233,
+          "r2_test": 0.7306891606334447,
+          "n_nodes": 25,
+          "height": 5,
+          "elapsed_sec": 1.745408296585083,
+          "expression": "((((-20.4264286761573 - x4) - (x1 - 16.116251888018212)) + (square(x5) / -0.3735205932043162)) * (square((x2 / x4)) / ((x4 + 0.6417504869858927) - (x5 + x4))))"
+        },
+        {
+          "seed": 6,
+          "rmse_train": 4.690798134336243,
+          "rmse_test": 4.717451657581049,
+          "r2_train": 0.7802026429582537,
+          "r2_test": 0.7878820667684439,
+          "n_nodes": 23,
+          "height": 5,
+          "elapsed_sec": 1.6514694690704346,
+          "expression": "((((95.26909279910234 / x2) / log_abs(x5)) * cos((x5 - -12.741478533932113))) + ((-29.368750679475554 + (48.011862409709934 + x5)) - (cos(x4) - cos(x4))))"
+        },
+        {
+          "seed": 7,
+          "rmse_train": 21.48622553604342,
+          "rmse_test": 21.637160098308783,
+          "r2_train": -3.6115746019303847,
+          "r2_test": -3.462343387651157,
+          "n_nodes": 23,
+          "height": 6,
+          "elapsed_sec": 1.032977819442749,
+          "expression": "(square((((x4 + x5) / x1) - (x3 - x2))) * (((x4 / x4) + (x3 + -7.256485182738128)) + (-11.01722816532786 / neg(x3))))"
+        },
+        {
+          "seed": 8,
+          "rmse_train": 6.797224350591781,
+          "rmse_test": 6.958194594305623,
+          "r2_train": 0.5384782341981726,
+          "r2_test": 0.5385171028475819,
+          "n_nodes": 27,
+          "height": 6,
+          "elapsed_sec": 1.7447710037231445,
+          "expression": "(((((x1 + 123.78108081643181) - x5) - square(x2)) / log_abs((-13.555590319831541 - x2))) - ((sin(x5) + (x3 / x3)) + (square(x4) / (x5 * x5))))"
+        },
+        {
+          "seed": 9,
+          "rmse_train": 13.848947514097166,
+          "rmse_test": 14.473194916978523,
+          "r2_train": -0.9158544723048645,
+          "r2_test": -0.9966010358901145,
+          "n_nodes": 27,
+          "height": 6,
+          "elapsed_sec": 1.9006783962249756,
+          "expression": "(((((x3 / x2) / x2) / -0.02768108723350522) * ((x1 - x4) - (x1 - 8.196770767112582))) / (((x5 + x1) + -13.822595570476459) + ((x4 - x5) - 1.074697944072057)))"
+        }
+      ],
+      "aggregate": {
+        "rmse_train_mean": 143.81729257685495,
+        "rmse_train_std": 419.9182203943057,
+        "rmse_test_mean": 149.19925617673783,
+        "rmse_test_std": 436.3231110508331,
+        "r2_train_mean": -1790.8714834687005,
+        "r2_train_std": 5661.024426133367,
+        "r2_test_mean": -1844.308241136659,
+        "r2_test_std": 5830.09172135765,
+        "n_nodes_mean": 22.2,
+        "n_nodes_std": 5.808040403899867,
+        "elapsed_sec_mean": 1.5031818628311158,
+        "elapsed_sec_std": 0.38478207176507545
+      }
+    },
+    "basic_ais": {
+      "runs": [
+        {
+          "seed": 0,
+          "rmse_train": 3.7588767486137074,
+          "rmse_test": 3.7470337303227375,
+          "r2_train": 0.8588616129959807,
+          "r2_test": 0.8661748695854516,
+          "n_nodes": 37,
+          "height": 6,
+          "elapsed_sec": 48.73305678367615,
+          "expression": "(((4.927 * ((x3 / 6.869) * x5)) + ((1.019 / x1) + ((4.87 / x2) * 8.333))) + ((((-1.433 - x2) + 7.247) / ((x1 - 0.023) - 8.078)) - (((x5 / x1) / x2) - -8.382)))"
+        },
+        {
+          "seed": 1,
+          "rmse_train": 3.4742088656995853,
+          "rmse_test": 3.389641313279275,
+          "r2_train": 0.8794295652553821,
+          "r2_test": 0.890485920122329,
+          "n_nodes": 36,
+          "height": 6,
+          "elapsed_sec": 43.25291156768799,
+          "expression": "(((-88.292 / (9.284 - x3)) / (((-3.931 / x1) + 7.135) - ((x5 + x2) * 4.697))) - ((((x5 / -7.816) / x1) / (sin(x2) / x5)) + (0.574 * ((x5 / -0.119) - -7.619))))"
+        },
+        {
+          "seed": 2,
+          "rmse_train": 4.0824599989322135,
+          "rmse_test": 3.988151785672169,
+          "r2_train": 0.833515864760062,
+          "r2_test": 0.8483976868565264,
+          "n_nodes": 33,
+          "height": 6,
+          "elapsed_sec": 25.214717149734497,
+          "expression": "((((-42.191 + x5) / (x2 + x5)) + (((x5 + -4.138) + x5) - -9.242)) + ((((-3.931 + x2) / -0.597) * (x4 - 9.648)) + (2.369 / ((x5 - -7.195) + 0.725))))"
+        },
+        {
+          "seed": 3,
+          "rmse_train": 4.160519559433894,
+          "rmse_test": 4.062963967511744,
+          "r2_train": 0.8270884059373856,
+          "r2_test": 0.8426566430386333,
+          "n_nodes": 37,
+          "height": 6,
+          "elapsed_sec": 25.368776082992554,
+          "expression": "(((((x4 / x3) - 3.511) * -2.181) + (((x1 * x2) + -1.685) / ((x5 * x5) * x4))) * ((-6.829 / (-8.907 / x5)) + (((x5 / x2) / x2) / ((x1 - x2) - x2))))"
+        },
+        {
+          "seed": 4,
+          "rmse_train": 3.9562518033002125,
+          "rmse_test": 3.91619939016823,
+          "r2_train": 0.8436503803515387,
+          "r2_test": 0.8538186187934359,
+          "n_nodes": 37,
+          "height": 6,
+          "elapsed_sec": 43.51577281951904,
+          "expression": "(((((x1 - 0.544) * x2) / 1.994) + (((x3 - x4) * x2) * (2.443 / x4))) - ((sin((x2 * 9.113)) / ((x3 + x4) / -6.334)) - ((cos(x4) * 7.491) / (9.22 / x3))))"
+        },
+        {
+          "seed": 5,
+          "rmse_train": 4.182827033486713,
+          "rmse_test": 4.1521019027185275,
+          "r2_train": 0.825229233552327,
+          "r2_test": 0.8356769537457533,
+          "n_nodes": 33,
+          "height": 6,
+          "elapsed_sec": 33.58201861381531,
+          "expression": "((neg(((x4 + -6.493) - x3)) - log_abs(((x5 + 7.916) * 9.316))) + ((((x3 - 8.211) - -1.263) * (6.347 / x2)) - (((x5 * -1.317) / x1) * (3.082 * x1))))"
+        },
+        {
+          "seed": 6,
+          "rmse_train": 4.049082468815173,
+          "rmse_test": 3.926619530105294,
+          "r2_train": 0.8362270307592933,
+          "r2_test": 0.853039671254777,
+          "n_nodes": 36,
+          "height": 6,
+          "elapsed_sec": 42.094258546829224,
+          "expression": "(((((x3 - x5) / -5.365) / (sin(x2) * 1.962)) - ((neg(x5) * x2) + (x2 - 1.875))) + ((sqrt_abs((5.387 * x4)) / 2.05) / (((-5.829 * x2) / x1) / (1.81 * x2))))"
+        },
+        {
+          "seed": 7,
+          "rmse_train": 4.066441677777223,
+          "rmse_test": 4.1261776254378635,
+          "r2_train": 0.8348197670643763,
+          "r2_test": 0.8377224995792547,
+          "n_nodes": 31,
+          "height": 6,
+          "elapsed_sec": 20.089492321014404,
+          "expression": "(sqrt_abs((((x2 + x5) * 7.925) * ((x5 + x2) - x4))) - (cos(((-2.547 + x1) - -6.749)) / (((x2 + x5) + x3) - ((x4 - -6.641) + x1))))"
+        },
+        {
+          "seed": 8,
+          "rmse_train": 3.8997273577919547,
+          "rmse_test": 3.980594100235657,
+          "r2_train": 0.8480861155487752,
+          "r2_test": 0.8489717256724237,
+          "n_nodes": 38,
+          "height": 6,
+          "elapsed_sec": 46.026297092437744,
+          "expression": "(((((x2 + x2) + x5) - (-3.484 + x4)) + (((x3 - x4) - -6.555) - (x4 - 7.3))) - ((((x4 - x1) - -7.136) / ((x5 - x4) / -1.588)) - (sin((x4 * x1)) / 0.434)))"
+        },
+        {
+          "seed": 9,
+          "rmse_train": 4.088938755254027,
+          "rmse_test": 4.034662118117726,
+          "r2_train": 0.832987033610769,
+          "r2_test": 0.8448410573073268,
+          "n_nodes": 38,
+          "height": 6,
+          "elapsed_sec": 45.069355964660645,
+          "expression": "(((((x5 + -7.714) + x5) - (x1 / x2)) + ((x3 - 9.63) + ((x5 - x4) + x2))) - (neg(((x1 + x5) + x3)) + (((x3 / x4) * -0.354) / ((x1 + -9.854) * x2))))"
+        }
+      ],
+      "aggregate": {
+        "rmse_train_mean": 3.97193342691047,
+        "rmse_train_std": 0.21587380921456684,
+        "rmse_test_mean": 3.9324145463569224,
+        "rmse_test_std": 0.22310875148829684,
+        "r2_train_mean": 0.841989500983589,
+        "r2_train_std": 0.01655549952605538,
+        "r2_test_mean": 0.8521785645955913,
+        "r2_test_std": 0.016045584908027797,
+        "n_nodes_mean": 35.6,
+        "n_nodes_std": 2.4129281427805145,
+        "elapsed_sec_mean": 37.294665694236755,
+        "elapsed_sec_std": 10.34255870285083
+      }
+    },
+    "linear_reg": {
+      "runs": [
+        {
+          "seed": 0,
+          "rmse_train": 4.038268404513312,
+          "rmse_test": 3.935912465455723,
+          "r2_train": 0.8371006540658433,
+          "r2_test": 0.8523432407081897,
+          "n_nodes": 6,
+          "height": null,
+          "elapsed_sec": 0.0010232925415039062,
+          "expression": "-5.8918*x1 + -1.6647*x2 + -0.1314*x3 + -3.1980*x4 + 4.1262*x5 + 80.1725"
+        },
+        {
+          "seed": 1,
+          "rmse_train": 4.038268404513312,
+          "rmse_test": 3.935912465455723,
+          "r2_train": 0.8371006540658433,
+          "r2_test": 0.8523432407081897,
+          "n_nodes": 6,
+          "height": null,
+          "elapsed_sec": 0.0005571842193603516,
+          "expression": "-5.8918*x1 + -1.6647*x2 + -0.1314*x3 + -3.1980*x4 + 4.1262*x5 + 80.1725"
+        },
+        {
+          "seed": 2,
+          "rmse_train": 4.038268404513312,
+          "rmse_test": 3.935912465455723,
+          "r2_train": 0.8371006540658433,
+          "r2_test": 0.8523432407081897,
+          "n_nodes": 6,
+          "height": null,
+          "elapsed_sec": 0.0006630420684814453,
+          "expression": "-5.8918*x1 + -1.6647*x2 + -0.1314*x3 + -3.1980*x4 + 4.1262*x5 + 80.1725"
+        },
+        {
+          "seed": 3,
+          "rmse_train": 4.038268404513312,
+          "rmse_test": 3.935912465455723,
+          "r2_train": 0.8371006540658433,
+          "r2_test": 0.8523432407081897,
+          "n_nodes": 6,
+          "height": null,
+          "elapsed_sec": 0.0005781650543212891,
+          "expression": "-5.8918*x1 + -1.6647*x2 + -0.1314*x3 + -3.1980*x4 + 4.1262*x5 + 80.1725"
+        },
+        {
+          "seed": 4,
+          "rmse_train": 4.038268404513312,
+          "rmse_test": 3.935912465455723,
+          "r2_train": 0.8371006540658433,
+          "r2_test": 0.8523432407081897,
+          "n_nodes": 6,
+          "height": null,
+          "elapsed_sec": 0.0006163120269775391,
+          "expression": "-5.8918*x1 + -1.6647*x2 + -0.1314*x3 + -3.1980*x4 + 4.1262*x5 + 80.1725"
+        },
+        {
+          "seed": 5,
+          "rmse_train": 4.038268404513312,
+          "rmse_test": 3.935912465455723,
+          "r2_train": 0.8371006540658433,
+          "r2_test": 0.8523432407081897,
+          "n_nodes": 6,
+          "height": null,
+          "elapsed_sec": 0.0006744861602783203,
+          "expression": "-5.8918*x1 + -1.6647*x2 + -0.1314*x3 + -3.1980*x4 + 4.1262*x5 + 80.1725"
+        },
+        {
+          "seed": 6,
+          "rmse_train": 4.038268404513312,
+          "rmse_test": 3.935912465455723,
+          "r2_train": 0.8371006540658433,
+          "r2_test": 0.8523432407081897,
+          "n_nodes": 6,
+          "height": null,
+          "elapsed_sec": 0.0005698204040527344,
+          "expression": "-5.8918*x1 + -1.6647*x2 + -0.1314*x3 + -3.1980*x4 + 4.1262*x5 + 80.1725"
+        },
+        {
+          "seed": 7,
+          "rmse_train": 4.038268404513312,
+          "rmse_test": 3.935912465455723,
+          "r2_train": 0.8371006540658433,
+          "r2_test": 0.8523432407081897,
+          "n_nodes": 6,
+          "height": null,
+          "elapsed_sec": 0.0006036758422851562,
+          "expression": "-5.8918*x1 + -1.6647*x2 + -0.1314*x3 + -3.1980*x4 + 4.1262*x5 + 80.1725"
+        },
+        {
+          "seed": 8,
+          "rmse_train": 4.038268404513312,
+          "rmse_test": 3.935912465455723,
+          "r2_train": 0.8371006540658433,
+          "r2_test": 0.8523432407081897,
+          "n_nodes": 6,
+          "height": null,
+          "elapsed_sec": 0.0005826950073242188,
+          "expression": "-5.8918*x1 + -1.6647*x2 + -0.1314*x3 + -3.1980*x4 + 4.1262*x5 + 80.1725"
+        },
+        {
+          "seed": 9,
+          "rmse_train": 4.038268404513312,
+          "rmse_test": 3.935912465455723,
+          "r2_train": 0.8371006540658433,
+          "r2_test": 0.8523432407081897,
+          "n_nodes": 6,
+          "height": null,
+          "elapsed_sec": 0.00060272216796875,
+          "expression": "-5.8918*x1 + -1.6647*x2 + -0.1314*x3 + -3.1980*x4 + 4.1262*x5 + 80.1725"
+        }
+      ],
+      "aggregate": {
+        "rmse_train_mean": 4.038268404513312,
+        "rmse_train_std": 0.0,
+        "rmse_test_mean": 3.935912465455723,
+        "rmse_test_std": 0.0,
+        "r2_train_mean": 0.8371006540658433,
+        "r2_train_std": 0.0,
+        "r2_test_mean": 0.8523432407081897,
+        "r2_test_std": 0.0,
+        "n_nodes_mean": 6.0,
+        "n_nodes_std": 0.0,
+        "elapsed_sec_mean": 0.0006471395492553711,
+        "elapsed_sec_std": 0.00013755198050634557
+      }
+    },
+    "poly_ridge": {
+      "runs": [
+        {
+          "seed": 0,
+          "rmse_train": 3.560274394419684,
+          "rmse_test": 3.4285927665413762,
+          "r2_train": 0.8733818627429807,
+          "r2_test": 0.8879545360515676,
+          "n_nodes": 21,
+          "height": null,
+          "elapsed_sec": 0.0015232563018798828,
+          "expression": "PolynomialRidge(d=2, alpha=1.0)"
+        },
+        {
+          "seed": 1,
+          "rmse_train": 3.560274394419684,
+          "rmse_test": 3.4285927665413762,
+          "r2_train": 0.8733818627429807,
+          "r2_test": 0.8879545360515676,
+          "n_nodes": 21,
+          "height": null,
+          "elapsed_sec": 0.001382589340209961,
+          "expression": "PolynomialRidge(d=2, alpha=1.0)"
+        },
+        {
+          "seed": 2,
+          "rmse_train": 3.560274394419684,
+          "rmse_test": 3.4285927665413762,
+          "r2_train": 0.8733818627429807,
+          "r2_test": 0.8879545360515676,
+          "n_nodes": 21,
+          "height": null,
+          "elapsed_sec": 0.0012233257293701172,
+          "expression": "PolynomialRidge(d=2, alpha=1.0)"
+        },
+        {
+          "seed": 3,
+          "rmse_train": 3.560274394419684,
+          "rmse_test": 3.4285927665413762,
+          "r2_train": 0.8733818627429807,
+          "r2_test": 0.8879545360515676,
+          "n_nodes": 21,
+          "height": null,
+          "elapsed_sec": 0.0012216567993164062,
+          "expression": "PolynomialRidge(d=2, alpha=1.0)"
+        },
+        {
+          "seed": 4,
+          "rmse_train": 3.560274394419684,
+          "rmse_test": 3.4285927665413762,
+          "r2_train": 0.8733818627429807,
+          "r2_test": 0.8879545360515676,
+          "n_nodes": 21,
+          "height": null,
+          "elapsed_sec": 0.0012280941009521484,
+          "expression": "PolynomialRidge(d=2, alpha=1.0)"
+        },
+        {
+          "seed": 5,
+          "rmse_train": 3.560274394419684,
+          "rmse_test": 3.4285927665413762,
+          "r2_train": 0.8733818627429807,
+          "r2_test": 0.8879545360515676,
+          "n_nodes": 21,
+          "height": null,
+          "elapsed_sec": 0.001252889633178711,
+          "expression": "PolynomialRidge(d=2, alpha=1.0)"
+        },
+        {
+          "seed": 6,
+          "rmse_train": 3.560274394419684,
+          "rmse_test": 3.4285927665413762,
+          "r2_train": 0.8733818627429807,
+          "r2_test": 0.8879545360515676,
+          "n_nodes": 21,
+          "height": null,
+          "elapsed_sec": 0.0013394355773925781,
+          "expression": "PolynomialRidge(d=2, alpha=1.0)"
+        },
+        {
+          "seed": 7,
+          "rmse_train": 3.560274394419684,
+          "rmse_test": 3.4285927665413762,
+          "r2_train": 0.8733818627429807,
+          "r2_test": 0.8879545360515676,
+          "n_nodes": 21,
+          "height": null,
+          "elapsed_sec": 0.0012290477752685547,
+          "expression": "PolynomialRidge(d=2, alpha=1.0)"
+        },
+        {
+          "seed": 8,
+          "rmse_train": 3.560274394419684,
+          "rmse_test": 3.4285927665413762,
+          "r2_train": 0.8733818627429807,
+          "r2_test": 0.8879545360515676,
+          "n_nodes": 21,
+          "height": null,
+          "elapsed_sec": 0.0011606216430664062,
+          "expression": "PolynomialRidge(d=2, alpha=1.0)"
+        },
+        {
+          "seed": 9,
+          "rmse_train": 3.560274394419684,
+          "rmse_test": 3.4285927665413762,
+          "r2_train": 0.8733818627429807,
+          "r2_test": 0.8879545360515676,
+          "n_nodes": 21,
+          "height": null,
+          "elapsed_sec": 0.0012116432189941406,
+          "expression": "PolynomialRidge(d=2, alpha=1.0)"
+        }
+      ],
+      "aggregate": {
+        "rmse_train_mean": 3.5602743944196846,
+        "rmse_train_std": 4.681111291435602e-16,
+        "rmse_test_mean": 3.4285927665413767,
+        "rmse_test_std": 4.681111291435602e-16,
+        "r2_train_mean": 0.8733818627429807,
+        "r2_train_std": 0.0,
+        "r2_test_mean": 0.8879545360515676,
+        "r2_test_std": 0.0,
+        "n_nodes_mean": 21.0,
+        "n_nodes_std": 0.0,
+        "elapsed_sec_mean": 0.0012772560119628906,
+        "elapsed_sec_std": 0.00010786852154710282
+      }
+    },
+    "ffx": {
+      "runs": [
+        {
+          "seed": 0,
+          "rmse_train": 3.036876672770512,
+          "rmse_test": 3.1091730503518487,
+          "r2_train": 0.9078737720344636,
+          "r2_test": 0.9078591404139931,
+          "n_nodes": null,
+          "height": null,
+          "elapsed_sec": 5.254173755645752,
+          "expression": "FFXRegressor()"
+        },
+        {
+          "seed": 1,
+          "rmse_train": 3.036876672770512,
+          "rmse_test": 3.1091730503518487,
+          "r2_train": 0.9078737720344636,
+          "r2_test": 0.9078591404139931,
+          "n_nodes": null,
+          "height": null,
+          "elapsed_sec": 5.251041412353516,
+          "expression": "FFXRegressor()"
+        },
+        {
+          "seed": 2,
+          "rmse_train": 3.036876672770512,
+          "rmse_test": 3.1091730503518487,
+          "r2_train": 0.9078737720344636,
+          "r2_test": 0.9078591404139931,
+          "n_nodes": null,
+          "height": null,
+          "elapsed_sec": 5.224510192871094,
+          "expression": "FFXRegressor()"
+        },
+        {
+          "seed": 3,
+          "rmse_train": 3.036876672770512,
+          "rmse_test": 3.1091730503518487,
+          "r2_train": 0.9078737720344636,
+          "r2_test": 0.9078591404139931,
+          "n_nodes": null,
+          "height": null,
+          "elapsed_sec": 5.230889797210693,
+          "expression": "FFXRegressor()"
+        },
+        {
+          "seed": 4,
+          "rmse_train": 3.036876672770512,
+          "rmse_test": 3.1091730503518487,
+          "r2_train": 0.9078737720344636,
+          "r2_test": 0.9078591404139931,
+          "n_nodes": null,
+          "height": null,
+          "elapsed_sec": 5.270434379577637,
+          "expression": "FFXRegressor()"
+        },
+        {
+          "seed": 5,
+          "rmse_train": 3.036876672770512,
+          "rmse_test": 3.1091730503518487,
+          "r2_train": 0.9078737720344636,
+          "r2_test": 0.9078591404139931,
+          "n_nodes": null,
+          "height": null,
+          "elapsed_sec": 5.224585056304932,
+          "expression": "FFXRegressor()"
+        },
+        {
+          "seed": 6,
+          "rmse_train": 3.036876672770512,
+          "rmse_test": 3.1091730503518487,
+          "r2_train": 0.9078737720344636,
+          "r2_test": 0.9078591404139931,
+          "n_nodes": null,
+          "height": null,
+          "elapsed_sec": 5.235075235366821,
+          "expression": "FFXRegressor()"
+        },
+        {
+          "seed": 7,
+          "rmse_train": 3.036876672770512,
+          "rmse_test": 3.1091730503518487,
+          "r2_train": 0.9078737720344636,
+          "r2_test": 0.9078591404139931,
+          "n_nodes": null,
+          "height": null,
+          "elapsed_sec": 5.227603197097778,
+          "expression": "FFXRegressor()"
+        },
+        {
+          "seed": 8,
+          "rmse_train": 3.036876672770512,
+          "rmse_test": 3.1091730503518487,
+          "r2_train": 0.9078737720344636,
+          "r2_test": 0.9078591404139931,
+          "n_nodes": null,
+          "height": null,
+          "elapsed_sec": 5.387471675872803,
+          "expression": "FFXRegressor()"
+        },
+        {
+          "seed": 9,
+          "rmse_train": 3.036876672770512,
+          "rmse_test": 3.1091730503518487,
+          "r2_train": 0.9078737720344636,
+          "r2_test": 0.9078591404139931,
+          "n_nodes": null,
+          "height": null,
+          "elapsed_sec": 5.260485887527466,
+          "expression": "FFXRegressor()"
+        }
+      ],
+      "aggregate": {
+        "rmse_train_mean": 3.036876672770512,
+        "rmse_train_std": 0.0,
+        "rmse_test_mean": 3.1091730503518487,
+        "rmse_test_std": 0.0,
+        "r2_train_mean": 0.9078737720344636,
+        "r2_train_std": 0.0,
+        "r2_test_mean": 0.9078591404139932,
+        "r2_test_std": 1.1702778228589004e-16,
+        "n_nodes_mean": null,
+        "n_nodes_std": null,
+        "elapsed_sec_mean": 5.256627058982849,
+        "elapsed_sec_std": 0.04875166082895698
+      }
+    },
+    "gplearn": {
+      "runs": [
+        {
+          "seed": 0,
+          "rmse_train": 3.533430526566431,
+          "rmse_test": 3.289806714466129,
+          "r2_train": 0.875284023377637,
+          "r2_test": 0.8968419235417082,
+          "n_nodes": 65,
+          "height": 17,
+          "elapsed_sec": 3.1944470405578613,
+          "expression": "mul(sqrt(neg(sub(div(mul(X1, X2), sqrt(X3)), div(mul(sub(sqrt(X3), sqrt(X0)), log(div(sub(div(mul(X1, X2), sqrt(X3)), sqrt(X3)), sqrt(X3)))), sqrt(neg(log(div(mul(sub(sqrt(X3), sqrt(X0)), sub(abs(abs(div(sqrt(sub(sqrt(X3), sqrt(X0))), div(neg(sub(0.612, X2)), cos(sub(-0.254, X4)))))), sub(-0.254, X4))), sqrt(X0))))))))), X4)"
+        },
+        {
+          "seed": 1,
+          "rmse_train": 3.5015658287065166,
+          "rmse_test": 3.47450435977576,
+          "r2_train": 0.8775232737756291,
+          "r2_test": 0.8849336884365496,
+          "n_nodes": 68,
+          "height": 24,
+          "elapsed_sec": 2.920104503631592,
+          "expression": "abs(add(add(abs(abs(abs(add(abs(add(add(add(abs(add(mul(mul(X4, X2), 0.629), sin(neg(mul(X4, add(add(abs(add(mul(mul(X4, X2), 0.629), sin(sin(neg(mul(X4, X2)))))), sin(add(X4, neg(X1)))), sin(X4))))))), sin(sin(neg(mul(X4, X2))))), sin(X4)), sin(sin(X4)))), sin(X4))))), sin(div(log(X2), sin(X4)))), sin(neg(mul(X4, X2)))))"
+        },
+        {
+          "seed": 2,
+          "rmse_train": 3.602462717994317,
+          "rmse_test": 3.561674514413174,
+          "r2_train": 0.8703632996437957,
+          "r2_test": 0.8790875760757466,
+          "n_nodes": 31,
+          "height": 8,
+          "elapsed_sec": 2.767611503601074,
+          "expression": "add(sub(abs(sub(sub(sub(sub(X4, sin(X3)), sin(mul(X2, X4))), sin(mul(0.493, mul(X2, X4)))), sin(X3))), sin(mul(X2, X4))), mul(0.493, mul(X2, X4)))"
+        },
+        {
+          "seed": 3,
+          "rmse_train": 3.6226102178466886,
+          "rmse_test": 3.7360572733112076,
+          "r2_train": 0.8689092060025467,
+          "r2_test": 0.8669577684763199,
+          "n_nodes": 80,
+          "height": 24,
+          "elapsed_sec": 2.793105363845825,
+          "expression": "neg(sub(cos(mul(add(X1, X2), X1)), neg(sub(cos(mul(mul(X4, X1), X1)), neg(sub(cos(sqrt(X3)), neg(sub(cos(mul(X4, sub(mul(X4, X1), add(X1, X1)))), neg(sub(cos(mul(add(X1, X2), X1)), neg(sub(cos(mul(mul(X4, X1), X1)), neg(sub(cos(sqrt(X3)), neg(sub(cos(mul(X4, sub(mul(X4, X1), add(X1, cos(mul(mul(mul(X4, X1), X1), X1)))))), sub(mul(X4, X1), add(X1, X2))))))))))))))))))"
+        },
+        {
+          "seed": 4,
+          "rmse_train": 4.6337310301394625,
+          "rmse_test": 4.444830941603173,
+          "r2_train": 0.7855181136197382,
+          "r2_test": 0.8116901815192112,
+          "n_nodes": 7,
+          "height": 3,
+          "elapsed_sec": 2.676741361618042,
+          "expression": "mul(mul(X4, sqrt(X1)), log(X4))"
+        },
+        {
+          "seed": 5,
+          "rmse_train": 4.0640420126408445,
+          "rmse_test": 4.025983622304618,
+          "r2_train": 0.8350146599578028,
+          "r2_test": 0.8455078283999655,
+          "n_nodes": 59,
+          "height": 18,
+          "elapsed_sec": 3.175611734390259,
+          "expression": "add(log(mul(X3, X4)), mul(sub(log(add(add(cos(sub(log(X1), sub(add(log(mul(X3, X4)), mul(sub(log(add(add(cos(sub(log(X1), sub(X2, X3))), X4), add(X4, X4))), sub(div(X4, -0.647), sub(X2, X3))), log(X1))), X3))), X4), add(X4, X4))), sub(div(X4, -0.647), sub(X2, X3))), log(X1)))"
+        },
+        {
+          "seed": 6,
+          "rmse_train": 4.1162442811643505,
+          "rmse_test": 3.9323377625356617,
+          "r2_train": 0.8307489938521099,
+          "r2_test": 0.8526113306918351,
+          "n_nodes": 64,
+          "height": 10,
+          "elapsed_sec": 3.4060206413269043,
+          "expression": "add(sqrt(add(abs(div(cos(abs(0.304)), neg(-0.252))), sub(abs(X3), div(X4, 0.342)))), mul(mul(div(cos(abs(0.304)), neg(div(-0.252, X4))), div(sqrt(sub(log(X2), sin(0.797))), sub(div(X1, X1), sin(div(-0.252, X4))))), div(sqrt(sub(log(X2), sin(0.797))), sub(div(X1, X1), sin(div(-0.252, add(sub(div(abs(X3), X1), sin(0.797)), X4)))))))"
+        },
+        {
+          "seed": 7,
+          "rmse_train": 3.795582001755097,
+          "rmse_test": 3.724641108447291,
+          "r2_train": 0.8560917355361864,
+          "r2_test": 0.8677695930345988,
+          "n_nodes": 52,
+          "height": 12,
+          "elapsed_sec": 2.90079402923584,
+          "expression": "add(abs(X2), sub(sin(mul(sub(abs(log(log(sin(abs(X0))))), neg(mul(div(log(X4), sin(0.698)), X4))), X4)), neg(sub(sin(mul(sub(abs(log(log(sin(abs(X0))))), neg(mul(div(log(X4), sin(0.698)), X4))), X4)), neg(mul(div(mul(X2, X4), add(X4, X1)), X4))))))"
+        },
+        {
+          "seed": 8,
+          "rmse_train": 4.165961295765703,
+          "rmse_test": 4.150164136902418,
+          "r2_train": 0.8266357919601117,
+          "r2_test": 0.8358302954925851,
+          "n_nodes": 32,
+          "height": 9,
+          "elapsed_sec": 2.8852505683898926,
+          "expression": "add(sin(X4), add(neg(neg(-0.445)), add(neg(neg(-0.445)), add(neg(sin(sub(neg(neg(-0.445)), mul(X3, X1)))), add(div(sin(X4), 0.104), mul(X2, mul(X0, neg(-0.445))))))))"
+        },
+        {
+          "seed": 9,
+          "rmse_train": 4.00710519405868,
+          "rmse_test": 3.996646782352275,
+          "r2_train": 0.8396051330229043,
+          "r2_test": 0.847751155417435,
+          "n_nodes": 65,
+          "height": 18,
+          "elapsed_sec": 2.8658058643341064,
+          "expression": "mul(add(log(add(sin(X2), add(sin(mul(add(log(X2), add(sin(X2), add(add(log(add(log(X2), add(add(div(sub(sin(X2), cos(-0.963)), mul(log(X2), cos(X1))), sqrt(X4)), X4))), log(X2)), X4))), X4)), add(sin(mul(add(log(add(sin(X2), add(X4, X4))), log(X2)), X4)), add(add(log(X2), sqrt(X4)), X4))))), log(X2)), X4)"
+        }
+      ],
+      "aggregate": {
+        "rmse_train_mean": 3.904273510663809,
+        "rmse_train_std": 0.35956092230422704,
+        "rmse_test_mean": 3.8336647216111706,
+        "rmse_test_std": 0.3443434721778886,
+        "r2_train_mean": 0.8465694230748462,
+        "r2_train_std": 0.028858794047364508,
+        "r2_test_mean": 0.8588981341085955,
+        "r2_test_std": 0.025325987063091655,
+        "n_nodes_mean": 52.3,
+        "n_nodes_std": 22.20135131022434,
+        "elapsed_sec_mean": 2.9585492610931396,
+        "elapsed_sec_std": 0.22730958345031002
+      }
+    }
+  },
+  "wilcoxon_rmse_test": {
+    "modified_ais_vs_basic_ais": {
+      "statistic": 0.0,
+      "p_value": 0.001953125
+    },
+    "modified_ais_vs_linear_reg": {
+      "statistic": 0.0,
+      "p_value": 0.001953125
+    },
+    "modified_ais_vs_poly_ridge": {
+      "statistic": 0.0,
+      "p_value": 0.001953125
+    },
+    "modified_ais_vs_ffx": {
+      "statistic": 0.0,
+      "p_value": 0.001953125
+    },
+    "modified_ais_vs_gplearn": {
+      "statistic": 0.0,
+      "p_value": 0.001953125
+    },
+    "basic_ais_vs_linear_reg": {
+      "statistic": 20.0,
+      "p_value": 0.4921875
+    },
+    "basic_ais_vs_poly_ridge": {
+      "statistic": 1.0,
+      "p_value": 0.00390625
+    },
+    "basic_ais_vs_ffx": {
+      "statistic": 0.0,
+      "p_value": 0.001953125
+    },
+    "basic_ais_vs_gplearn": {
+      "statistic": 19.0,
+      "p_value": 0.431640625
+    },
+    "linear_reg_vs_poly_ridge": {
+      "statistic": 0.0,
+      "p_value": 0.001953125
+    },
+    "linear_reg_vs_ffx": {
+      "statistic": 0.0,
+      "p_value": 0.001953125
+    },
+    "linear_reg_vs_gplearn": {
+      "statistic": 20.0,
+      "p_value": 0.4921875
+    },
+    "poly_ridge_vs_ffx": {
+      "statistic": 0.0,
+      "p_value": 0.001953125
+    },
+    "poly_ridge_vs_gplearn": {
+      "statistic": 3.0,
+      "p_value": 0.009765625
+    },
+    "ffx_vs_gplearn": {
+      "statistic": 0.0,
+      "p_value": 0.001953125
+    }
+  }
+}
